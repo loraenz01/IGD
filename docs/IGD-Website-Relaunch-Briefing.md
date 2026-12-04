@@ -108,7 +108,7 @@ Die Website ist die **Fortsetzung der Wahlkampagne 2026**: Wappenrot, Anthrazit,
 - Als **SVG** aus der Vektordatei erzeugen, Favicon (SVG + 32 px PNG + Apple Touch Icon 180 px) aus dem „G“ ableiten.
 
 ### 5.4 Wappen
-Gemeindewappen (rot mit weissem Schrägwellenbalken) wie in der Kampagne als Gestaltungselement verwenden. **Hinweis:** Verwendung des Gemeindewappens durch einen politischen Verein vorab bei der Gemeindeverwaltung abklären (offener Punkt).
+Gemeindewappen (rot mit weissem Schrägwellenbalken) wie in der Kampagne als Gestaltungselement verwenden. **Hinweis:** Verwendung des Gemeindewappens durch einen politischen Verein vorab bei der Gemeindeverwaltung abklären (offener Punkt). Die Anfrage ging am 4.12.2026 an die Gemeinde, die Antwort steht aus.
 
 ### 5.5 Typografie
 - **Fira Sans** (Google Fonts, **lokal einbinden** – nicht vom Google-CDN laden, wegen Datenschutz).
@@ -361,7 +361,7 @@ Lorenz jeden dieser Schritte in einfachen Worten erklären und Zugangsdaten **ni
 - **Domain-Transfer unabhängig von der Kündigung:** In Jimdo unter Domains → igdiessbach.ch → **«Transfercode anfordern»**. Den Code schickt Jimdo an die E-Mail-Adresse, die bei der Domain hinterlegt ist (Domain-Kontaktdaten/WHOIS, dort selbst änderbar). Der Transfer hat keine Auswirkung auf das Website-Paket. Jimdo-E-Mail-Dienste (Weiterleitung info@) enden dabei. Alternativ lässt sich der Transfer auch auf der Kündigungsseite auslösen. ⚠️ Vorausgewählt ist «Domain soll gelöscht werden». Diese Option darf nicht gewählt werden, sonst gehen Domain und Weiterleitungen unwiderruflich verloren.
 - **Ablauf:** (1) Domain-Kontaktdaten (WHOIS) auf den Verein ändern, als E-Mail eine verlässliche Adresse **ausserhalb** von igdiessbach.ch angeben. (2) April 2027: «Transfercode anfordern» und die Domain beim neuen Anbieter übernehmen. Dort den DNS zuerst weiter auf Jimdo zeigen lassen und die Weiterleitung info@ **vorher** anlegen. (3) Am 13.5.2027 den DNS auf Netlify umstellen. (4) Jimdo-Paket fristgerecht per 9.7.2027 kündigen. Die Funktion «Website transferieren» in Jimdo wird **nicht** gebraucht.
 - **Domain-Inhaber (WHOIS, geprüft 3.11.2026):** Eingetragen ist noch die Firma des früheren Betreuers. Die Kontakt-E-Mail ist nicht mehr zustellbar, die Telefonnummer ist ein Platzhalter. Risiko: Die Registrierungsstelle kann die Domain deaktivieren, und der Transfercode käme nicht an. → **Behoben:** Die Zustimmung lag am 4.11.2026 schriftlich vor, danach wurden die Kontaktdaten auf den Verein geändert (gültige Telefonnummer, E-Mail ausserhalb der Domain).
-- **Vertragspartner** ist auf den Verein geändert. Die schriftliche Bestätigung beider Seiten steht noch aus. Das alte Kontaktformular sendet neu an info@igdiessbach.ch.
+- **Vertragspartner** ist auf den Verein geändert: von beiden Seiten unterzeichnet und von Jimdo umgesetzt (Dezember 2026). Das alte Kontaktformular sendet neu an info@igdiessbach.ch.
 - **Kosten:** Mit der neuen Lösung (Netlify gratis, dazu Domain und E-Mail bei einem CH-Anbieter) sinken die laufenden Kosten deutlich.
 
 ---
