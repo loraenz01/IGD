@@ -251,3 +251,6 @@ strong { font-weight: 600; }
 .formular__honig { position: absolute; left: -9999px; }
 .formular__hinweis { font-size: 0.9375rem; color: var(--igd-grau); margin: 0; }
 .formular button { justify-self: start; }
+
+/* Auf igdiessbach.ch (live) werden Platzhalter-Hinweise ausgeblendet; auf der Test-Adresse bleiben sie sichtbar. */
+.live .platzhalter { display: none; }

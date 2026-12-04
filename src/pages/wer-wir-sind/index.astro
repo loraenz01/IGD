@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Seitenkopf from '../../components/Seitenkopf.astro';
 import { WERTE } from '../../lib/werte';
+import { IST_LIVE } from '../../lib/site';
 ---
 <Base titel="Wer wir sind" beschreibung="Die IG Diessbach betreibt parteiunabhängige Politik für die Gemeinde Diessbach – unsere Werte, unsere Bilanz, unsere Statuten.">
   <Seitenkopf dachzeile="Über uns" titel="Wer wir sind" lead="Parteiunabhängige Politik für Diessbach – seit 2006." />
@@ -21,12 +22,12 @@ import { WERTE } from '../../lib/werte';
     </div>
   </section>
 
-  <section class="section section--hell" id="leistungsbilanz">
+  {!IST_LIVE && (<section class="section section--hell" id="leistungsbilanz">
     <div class="container prose">
       <h2>Was wir erreicht haben (2023–2026)</h2>
       <p class="platzhalter">Leistungsbilanz: 3–5 Punkte werden vom Vorstand geliefert (offener Punkt 9).</p>
     </div>
-  </section>
+  </section>)}
 
   <section class="section" id="so-arbeiten-wir">
     <div class="container prose">

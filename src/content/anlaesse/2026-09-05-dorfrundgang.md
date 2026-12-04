@@ -7,5 +7,3 @@ kurz: Geschichtliche Führung durch Diessbach mit Mitgliedern der Gruppe für Do
 ---
 
 In Zusammenarbeit mit der Gruppe für Dorf- und Heimatkunde lud die IG Diessbach zu einem Dorfrundgang mit geschichtlicher Führung ein.
-
-*Fotos vom Anlass folgen.*

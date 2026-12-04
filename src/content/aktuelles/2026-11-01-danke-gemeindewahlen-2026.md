@@ -6,8 +6,6 @@ bild: ../../assets/kampagne/gruppenfoto-kampagne-2026.jpg
 bild_alt: Gruppenfoto der Kandidierenden der IG Diessbach vor einer Steinmauer im Grünen
 ---
 
-*Entwurf – Text vom Vorstand prüfen und freigeben lassen.*
-
 Liebe Diessbacherinnen und Diessbacher
 
 Am 25. Oktober 2026 haben Sie gewählt – und der IG Diessbach Ihr Vertrauen geschenkt. Von unseren 9 Kandidierenden wurden 8 gewählt. Dafür danken wir Ihnen herzlich.
@@ -23,4 +21,4 @@ Alle Gewählten stellen wir unter [Köpfe](/koepfe/) vor.
 
 ## Danke, Martin Kunz
 
-Ein besonderer Dank geht an Martin Kunz. Er hat sich als Gemeinderat und Vize-Gemeindepräsident während Jahren mit grossem Einsatz für Diessbach engagiert. *(Formulierung mit dem Vorstand abstimmen.)*
+Ein besonderer Dank geht an Martin Kunz. Er hat sich als Gemeinderat und Vize-Gemeindepräsident während Jahren mit grossem Einsatz für Diessbach engagiert.

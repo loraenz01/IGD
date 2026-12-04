@@ -432,3 +432,4 @@ Lorenz jeden dieser Schritte in einfachen Worten erklären und Zugangsdaten **ni
 | 1.11.2026 | Formulare gehen bis zum Go-live an Lorenz Gerber (Adresse nur in den Netlify-Einstellungen, nicht im Code). CMS-Pflege: Lorenz, Michaela, Helena. |
 | 1.11.2026 | Netlify bleibt für den Prototyp im Gratisabo (keine weiteren Team-Mitglieder). |
 | 1.11.2026 | **Köpfe: jedes Gremium vollständig** (präzisiert Kap. 7.4). Wer in mehreren Gremien ist, erscheint in jedem Abschnitt; die Karte zeigt jeweils alle Funktionen, die des Abschnitts zuoberst. Kommissionen mit eigenem Untertitel und Sitzzahl. Behörden: «bisher» vor «neu». |
+| 4.12.2026 | **Go-live vorgezogen auf Anfang Januar 2027**, damit die Anlässe (Apfelchüechli-Plausch 22.1.) schon auf der neuen Seite stehen. Die offizielle Präsentation bleibt an der 20. HV. Danach wird die Seite laufend weiterentwickelt. Domain und E-Mail ziehen zu **Hosttech**, in ein eigenes Vereinskonto. |
