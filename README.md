@@ -65,17 +65,16 @@ Hilfsskripte:
 - [ ] Zitate «Darum engagiere ich mich» je Person
 - [ ] Leistungsbilanz 2023–2026 (3–5 Punkte)
 - [ ] Ressorts Gemeinderat 2027–2030 und Ergebnis Gemeindepräsidium (22.11.2026)
-- [ ] Gemeindewappen: Erlaubnis der Gemeinde
+- [ ] Gemeindewappen: Erlaubnis der Gemeinde – Anfrage am 4.12.2026 verschickt, **Antwort ausstehend**
 - [ ] Hochaufgelöstes Dorffoto für die Startseite
 - [ ] Zeit/Ort Apfelchüechli-Plausch 22.1.2027 und 20. HV 13.5.2027, Traktanden GV 1.12.2026
 - [ ] Impressum und Datenschutz vom Vorstand prüfen lassen
 - [ ] Funktionsadressen info@ / praesidium@ / anlaesse@ einrichten
 - [ ] Antwortfrist bei «Ihr Anliegen» (Vorschlag: innert zwei Wochen) bestätigen
 - [x] Jimdo: Empfänger des alten Kontaktformulars auf info@igdiessbach.ch umgestellt (3.11.2026)
-- [ ] Jimdo: Vertragspartner auf den Verein geändert – bisheriger Inhaber hat unterschrieben; **Unterschrift Verein + Bestätigung durch Jimdo ausstehend**
+- [x] Jimdo: Vertragspartner auf den Verein geändert – von beiden Seiten unterzeichnet und von Jimdo umgesetzt (Dezember 2026)
 - [x] Domain-Inhaber: Zustimmung des bisherigen Inhabers liegt schriftlich vor (4.11.2026, Formular «Änderung des Vertragsinhabers» inkl. Domains); Original bei den Vereinsunterlagen, nicht im Repo
 - [x] Domain-Kontaktdaten (WHOIS) auf den Verein geändert, mit gültiger Telefonnummer und E-Mail ausserhalb von igdiessbach.ch (Dezember 2026)
-- [ ] Formular «Änderung des Vertragsinhabers»: Unterschrift Verein und Versand an Jimdo (billing@jimdo.de) – Bestätigung durch Jimdo abwarten
 - [x] Jimdo: E-Mail geprüft (3.11.2026) – keine Postfächer, keine Weiterleitungen vorhanden. Neu eingerichtet und getestet: Weiterleitung **info@igdiessbach.ch → Lorenz**
 - [x] Jimdo: Kündigung geprüft – möglich «zum Ende der Vertragslaufzeit 09.07.2027». **Jetzt noch nicht kündigen, keine Zahlungsmethode hinterlegen.**
 - [ ] April 2027: Anbieter für Domain und E-Mail wählen (z.B. Infomaniak/Hostpoint), Funktionsadressen einrichten – **Weiterleitung info@ identisch übernehmen**
