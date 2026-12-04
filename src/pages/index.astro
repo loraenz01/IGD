@@ -6,7 +6,7 @@ import AnlassKarte from '../components/AnlassKarte.astro';
 import BeitragKarte from '../components/BeitragKarte.astro';
 import gruppenfoto from '../assets/kampagne/gruppenfoto-kampagne-2026.jpg';
 import { anlaesse, beitraege, versammlungen } from '../lib/inhalte';
-import { SITE, datumLang } from '../lib/site';
+import { SITE, datumLang, IST_LIVE } from '../lib/site';
 import { WERTE } from '../lib/werte';
 
 const { kommend } = await anlaesse();
@@ -124,8 +124,8 @@ const zeigeDanke = new Date() < new Date('2027-03-01');
     </div>
   </section>
 
-  <!-- 7. WhatsApp -->
-  <section class="section whatsapp">
+  <!-- 7. WhatsApp (live nur mit Kanal-Link) -->
+  {(SITE.whatsappKanal || !IST_LIVE) && (<section class="section whatsapp">
     <div class="container whatsapp__innen">
       <div>
         <h2>Immer auf dem Laufenden</h2>
@@ -137,7 +137,7 @@ const zeigeDanke = new Date() < new Date('2027-03-01');
         <p class="platzhalter">Link zum WhatsApp-Kanal folgt (offener Punkt 11).</p>
       )}
     </div>
-  </section>
+  </section>)}
 </Base>
 
 <style>

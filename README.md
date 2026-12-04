@@ -10,9 +10,10 @@ Grundlage: [`docs/IGD-Website-Relaunch-Briefing.md`](docs/IGD-Website-Relaunch-B
 | 1 – Grundgerüst | Astro-Projekt, Design-System, Layout, Navigation, Netlify-Konfiguration | ✅ erledigt |
 | 2 – Inhalte | Alle Seiten mit Texten, Chronik aus Archiv, Impressum/Datenschutz | 🟡 grösstenteils erledigt |
 | 3 – Funktionen | Formulare, Anmeldung, .ics, CMS + Logins, täglicher Rebuild | ✅ erledigt und eingerichtet |
-| 4–6 | Review, Launch-Vorbereitung, Go-live an der 20. HV (13.5.2027) | offen |
+| 4–5 | Review und Launch-Vorbereitung | 🟡 laufend |
+| 6 | **Go-live vorgezogen auf Anfang Januar 2027** (Entscheid 4.12.2026), offizielle Präsentation an der 20. HV (13.5.2027), danach laufende Weiterentwicklung | geplant |
 
-Alles, was noch fehlt, ist auf der Website als orange gestrichelter Kasten **«Platzhalter»** markiert.
+Alles, was noch fehlt, ist auf der Test-Adresse als orange gestrichelter Kasten **«Platzhalter»** markiert. Unter igdiessbach.ch (live) werden diese Kästen automatisch ausgeblendet, ebenso die Abschnitte Leistungsbilanz (bis Inhalte da sind) und WhatsApp-Kanal (bis ein Link eingetragen ist).
 
 ## Wo ist was?
 
@@ -77,10 +78,11 @@ Hilfsskripte:
 - [x] Domain-Kontaktdaten (WHOIS) auf den Verein geändert, mit gültiger Telefonnummer und E-Mail ausserhalb von igdiessbach.ch (Dezember 2026)
 - [x] Jimdo: E-Mail geprüft (3.11.2026) – keine Postfächer, keine Weiterleitungen vorhanden. Neu eingerichtet und getestet: Weiterleitung **info@igdiessbach.ch → Lorenz**
 - [x] Jimdo: Kündigung geprüft – möglich «zum Ende der Vertragslaufzeit 09.07.2027». **Jetzt noch nicht kündigen, keine Zahlungsmethode hinterlegen.**
-- [ ] April 2027: Anbieter für Domain und E-Mail wählen (z.B. Infomaniak/Hostpoint), Funktionsadressen einrichten – **Weiterleitung info@ identisch übernehmen**
-- [ ] April 2027: beim neuen Anbieter Weiterleitung info@ anlegen, dann in Jimdo «Transfercode anfordern» und Domain übernehmen; DNS zuerst weiter auf Jimdo zeigen lassen
+- [ ] Dezember 2026: **eigenes Hosttech-Kundenkonto für den Verein** eröffnen (Login mit privater Adresse, nicht @igdiessbach.ch; Zugangsdaten bei den Vereinsunterlagen); prüfen, ob E-Mail-Weiterleitungen ohne Hosting möglich sind
+- [ ] Ende Dezember 2026: in Jimdo «Transfercode anfordern», Domain zu Hosttech übertragen; **gleich danach** Weiterleitung info@ bei Hosttech anlegen; DNS zuerst weiter auf Jimdo zeigen lassen
 - [ ] Bis spätestens Juni 2027: Jimdo-Paket per 09.07.2027 kündigen – **niemals «Domain löschen» wählen** (auf der Kündigungsseite vorausgewählt)
-- [ ] 13.5.2027: DNS beim neuen Anbieter auf Netlify umstellen (Go-live); Jimdo-Seite läuft bis 9.7.2027 aus
+- [ ] Anfang Januar 2027 (Go-live): DNS bei Hosttech auf Netlify umstellen, Domain in Netlify hinzufügen, HTTPS prüfen; Beitrag «Unsere neue Website ist online» freigeben; Jimdo bleibt bis 9.7.2027 als Rückfallebene
+- [ ] Vor dem Go-live: Freigabe Impressum/Datenschutz durch den Vorstand (per WhatsApp mit Frist)
 - [ ] Vor dem Go-live: GitHub-Projekt in ein Vereinskonto verschieben
 - [ ] Beim Go-live: Michaela und Helena für das Pflege-Programm freischalten (GitHub-Konto erstellen, als Collaborator einladen, Einladung annehmen)
 - [ ] Beim Go-live: E-Mail-Benachrichtigung der Formulare von Lorenz auf die Funktionsadressen umstellen
