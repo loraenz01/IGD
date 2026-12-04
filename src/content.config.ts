@@ -83,8 +83,10 @@ const gemeindeversammlungen = defineCollection({
           titel: z.string(),
           worum: z.string(),
           kosten: z.string().optional(),
-          empfehlung: z.enum(['Ja', 'Nein', 'Stimmfreigabe', 'Kenntnisnahme']),
+          antrag: z.string().optional(), // Antrag des Gemeinderats
+          empfehlung: z.enum(['Ja', 'Nein', 'Stimmfreigabe', 'Kenntnisnahme']).optional(),
           begruendung: z.string().optional(),
+          beschluss: z.string().optional(), // Entscheid der Versammlung (nachträglich)
         }),
       )
       .default([]),
