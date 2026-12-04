@@ -10,8 +10,8 @@ entwurf: true
 Mit dem neuen Jahr beginnt die Amtsperiode 2027–2030. Wir freuen uns, dass Sie uns Ihr Vertrauen geschenkt haben, und wünschen allen Gewählten viel Freude und Erfolg im Amt.
 
 - **Gemeinderat:** Michael Burri, Martina Wipf, Christian Beglinger
-- **Planungs-, Bau- und Betriebskommission:** Iwan Walther, Tania Zingg, Lorenz Gerber-Cartier
-- **Bildungskommission:** Michaela Rodrigues-Udry, Ayla Ruch
-- **Elektrizitäts- und Wasserkommission:** Marco Tribastone, Adrian Zingg
+- **PBBK – Planungs-, Bau- und Betriebskommission:** Iwan Walther, Tania Zingg, Lorenz Gerber-Cartier
+- **BIKO – Bildungskommission:** Michaela Rodrigues-Udry, Ayla Ruch
+- **EWK – Elektrizitäts- und Wasserkommission:** Marco Tribastone, Adrian Zingg
 
 Wer sie sind und wofür sie sich einsetzen, lesen Sie unter [Köpfe](/koepfe/). Haben Sie ein Anliegen? [Schreiben Sie uns](/mitmachen/#anliegen).

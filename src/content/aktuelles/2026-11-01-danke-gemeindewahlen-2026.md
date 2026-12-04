@@ -13,9 +13,9 @@ Am 25. Oktober 2026 haben Sie gewählt – und der IG Diessbach Ihr Vertrauen ge
 ## Unsere Vertretung ab 1. Januar 2027
 
 - **Gemeinderat (3 Sitze):** Michael Burri (bisher), Martina Wipf (neu), Christian Beglinger (bisher)
-- **Planungs-, Bau- und Betriebskommission (3 Sitze):** Iwan Walther (bisher), Tania Zingg (neu), Lorenz Gerber-Cartier (neu)
-- **Bildungskommission (2 Sitze):** Michaela Rodrigues-Udry (bisher), Ayla Ruch (neu)
-- **Elektrizitäts- und Wasserkommission:** Marco Tribastone und Adrian Zingg (beide bisher, in stiller Wahl gewählt)
+- **PBBK – Planungs-, Bau- und Betriebskommission (3 Sitze):** Iwan Walther (bisher), Tania Zingg (neu), Lorenz Gerber-Cartier (neu)
+- **BIKO – Bildungskommission (2 Sitze):** Michaela Rodrigues-Udry (bisher), Ayla Ruch (neu)
+- **EWK – Elektrizitäts- und Wasserkommission (2 Sitze):** Marco Tribastone und Adrian Zingg (beide bisher, in stiller Wahl gewählt)
 
 Alle Gewählten stellen wir unter [Köpfe](/koepfe/) vor.
 

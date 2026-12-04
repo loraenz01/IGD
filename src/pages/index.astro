@@ -54,7 +54,8 @@ const zeigeDanke = new Date() < new Date('2027-03-01');
           <ul class="resultat">
             <li><strong>3</strong> <span>Sitze im Gemeinderat</span></li>
             <li><strong>3</strong> <span>Sitze in der PBBK</span></li>
-            <li><strong>2</strong> <span>Sitze in der Bildungs&shy;kommission</span></li>
+            <li><strong>2</strong> <span>Sitze in der BIKO</span></li>
+            <li><strong>2</strong> <span>Sitze in der EWK (still gewählt)</span></li>
           </ul>
           <a href="/koepfe/" class="knopf knopf--sekundaer">Unsere Köpfe kennenlernen</a>
         </div>
@@ -171,7 +172,8 @@ const zeigeDanke = new Date() < new Date('2027-03-01');
   .danke :global(.danke__bild) { width: 100%; border-radius: var(--radius); box-shadow: var(--schatten); }
   @media (min-width: 56rem) { .danke__raster { grid-template-columns: 1.15fr 1fr; gap: 3rem; } }
 
-  .resultat { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; display: grid; gap: 0.75rem; grid-template-columns: repeat(3, 1fr); }
+  .resultat { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (min-width: 30rem) { .resultat { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   .resultat li { display: flex; flex-direction: column; border-top: 4px solid var(--igd-primaer); padding-top: 0.5rem; line-height: 1.25; font-size: 0.9375rem; }
   .resultat strong { font-size: 2.5rem; font-weight: 800; line-height: 1.1; color: var(--igd-primaer); }
 

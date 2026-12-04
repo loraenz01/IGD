@@ -8,7 +8,7 @@ Die zugehörigen Angaben (Funktionen, Jahrgang, Beruf, Anliegen) stehen in `src/
 
 | Datei | Person | Funktion(en) ab 2027 | Quelle |
 |---|---|---|---|
-| michaela-rodrigues-udry.jpg | Michaela Rodrigues-Udry | Präsidentin · Bildungskommission | Kampagne |
+| michaela-rodrigues-udry.jpg | Michaela Rodrigues-Udry | Präsidentin · BIKO | Kampagne |
 | iwan-walther.jpg | Iwan Walther | Vizepräsident · PBBK | Kampagne |
 | helena-burri.jpg | Helena Burri | Sekretärin | **Initialen-Platzhalter** |
 | jose-saez.jpg | José Saez | Kassier | **Initialen-Platzhalter** |
@@ -17,7 +17,7 @@ Die zugehörigen Angaben (Funktionen, Jahrgang, Beruf, Anliegen) stehen in `src/
 | michael-burri.jpg | Michael Burri | Gemeinderat (bisher Gemeindepräsident) | Kampagne |
 | christian-beglinger.jpg | Christian Beglinger | Gemeinderat | Kampagne |
 | tania-zingg.jpg | Tania Zingg | PBBK | Kampagne |
-| ayla-ruch.jpg | Ayla Ruch | Bildungskommission | Kampagne |
+| ayla-ruch.jpg | Ayla Ruch | BIKO | Kampagne |
 | marco-tribastone.jpg | Marco Tribastone | EWK (still gewählt) | Kampagne |
 | adrian-zingg.jpg | Adrian Zingg | EWK (still gewählt) | Kampagne |
 | martin-kunz.jpg | Martin Kunz | – (nicht wiedergewählt, nur für Dank-Beitrag) | Kampagne |

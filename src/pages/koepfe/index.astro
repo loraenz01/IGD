@@ -58,7 +58,7 @@ const sitze = (n: number) => (n === 1 ? '1 Sitz' : `${n} Sitze`);
       <p class="lead text-breite">Unsere Vertretung in den Kommissionen der Gemeinde, Amtsperiode 2027–2030.</p>
       {kommissionen.map((g) => (
         <div class="kommission" id={g.toLowerCase()}>
-          <h3>{GREMIEN[g].lang} <span class="sitze">{sitze(mit(g).length)}</span></h3>
+          <h3>{GREMIEN[g].titel} <span class="sitze">{sitze(mit(g).length)}</span><span class="kommission__lang">{GREMIEN[g].lang}</span></h3>
           <div class="raster" style="--min: 15rem">{mit(g).map((p) => <PersonKarte person={p} gremium={g} ueberschrift="h4" />)}</div>
         </div>
       ))}
@@ -75,4 +75,5 @@ const sitze = (n: number) => (n === 1 ? '1 Sitz' : `${n} Sitze`);
   }
   .kommission { margin-top: 2.5rem; }
   .kommission h3 { font-size: var(--fs-h3); margin-bottom: 1rem; }
+  .kommission__lang { display: block; font-size: 1rem; font-weight: 600; color: var(--igd-grau); margin-top: 0.3rem; letter-spacing: 0; }
 </style>
