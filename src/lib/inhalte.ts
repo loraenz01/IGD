@@ -19,7 +19,7 @@ export const GREMIEN = {
   Vorstand: { titel: 'Vorstand', lang: 'Vorstand der IG Diessbach' },
   Gemeinderat: { titel: 'Gemeinderat', lang: 'Gemeinderat' },
   PBBK: { titel: 'PBBK', lang: 'Planungs-, Bau- und Betriebskommission' },
-  Bildungskommission: { titel: 'Bildungskommission', lang: 'Bildungskommission' },
+  Bildungskommission: { titel: 'BIKO', lang: 'Bildungskommission' },
   EWK: { titel: 'EWK', lang: 'Elektrizitäts- und Wasserkommission' },
 } as const;
 

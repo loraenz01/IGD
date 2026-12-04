@@ -30,8 +30,8 @@ const statusText = (s?: string) => (s ? ` (${s})` : '');
     <ul class="person__rollen">
       {rollen.map((r) => (
         <li>
-          <strong>{r.funktion === 'Mitglied' ? GREMIEN[r.gremium].lang : r.funktion}</strong>
-          {r.funktion !== 'Mitglied' && r.gremium !== 'Gemeinderat' && <span> · {GREMIEN[r.gremium].titel}</span>}
+          <strong>{r.funktion === 'Mitglied' ? <abbr title={GREMIEN[r.gremium].lang}>{GREMIEN[r.gremium].titel}</abbr> : r.funktion}</strong>
+          {r.funktion !== 'Mitglied' && r.gremium !== 'Gemeinderat' && <span> · <abbr title={GREMIEN[r.gremium].lang}>{GREMIEN[r.gremium].titel}</abbr></span>}
           {r.status && <span class="grau">{statusText(r.status)}</span>}
           {r.ressort && <span class="grau"> · Ressort {r.ressort}</span>}
         </li>
@@ -56,6 +56,7 @@ const statusText = (s?: string) => (s ? ` (${s})` : '');
   .person__name { font-size: 1.3rem; margin: 0; }
   .person__rollen { list-style: none; padding: 0; margin: 0; font-size: var(--fs-klein); }
   .person__rollen strong { color: var(--igd-primaer); }
+  .person__rollen abbr { text-decoration: none; }
   .person__info { font-size: 0.9375rem; color: var(--igd-grau); }
   .person__zitat { margin: 0.5rem 0 0; font-style: italic; border-left: 3px solid var(--igd-primaer); padding-left: 0.75rem; }
   .person__anliegen { margin-top: 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--igd-linie); font-size: 0.9375rem; }
