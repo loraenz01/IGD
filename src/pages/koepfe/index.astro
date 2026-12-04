@@ -11,12 +11,17 @@ const personen = await aktivePersonen();
  * Jedes Gremium wird VOLLSTÄNDIG gezeigt (Entscheid 1.11.2026).
  * Wer in mehreren Gremien ist, erscheint in jedem davon – die Karte zeigt jeweils
  * alle Funktionen, die des aktuellen Abschnitts zuoberst.
- * Reihenfolge: Vorstand wie in personen.json, Behörden «bisher» vor «neu».
+ * Reihenfolge: Vorstand wie in personen.json; Gemeinderat Präsident, Vize, dann «bisher» vor «neu».
  */
 const mit = (g: Gremium) => {
   const liste = personen.filter((p) => p.data.rollen.some((r) => r.gremium === g));
   if (g === 'Vorstand') return liste;
-  const rang = (p: (typeof liste)[number]) => (p.data.rollen.find((r) => r.gremium === g)?.status === 'bisher' ? 0 : 1);
+  const rang = (p: (typeof liste)[number]) => {
+    const r = p.data.rollen.find((x) => x.gremium === g);
+    if (r?.funktion === 'Gemeindepräsident') return 0;
+    if (r?.funktion === 'Vize-Gemeindepräsident') return 1;
+    return r?.status === 'bisher' ? 2 : 3;
+  };
   return [...liste].sort((a, b) => rang(a) - rang(b));
 };
 
