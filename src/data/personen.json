@@ -147,10 +147,9 @@
       "rollen": [
         {
           "gremium": "Gemeinderat",
-          "funktion": "Gemeinderat",
+          "funktion": "Gemeindepräsident",
           "status": "bisher",
-          "ressort": null,
-          "bemerkung": "Bisher Gemeindepräsident – Urnenwahl Präsidium am 22.11.2026"
+          "ressort": null
         }
       ],
       "anliegen": [
@@ -170,8 +169,8 @@
       "rollen": [
         {
           "gremium": "Gemeinderat",
-          "funktion": "Gemeinderat",
-          "status": "bisher",
+          "funktion": "Vize-Gemeindepräsident",
+          "status": "neu",
           "ressort": null
         }
       ],

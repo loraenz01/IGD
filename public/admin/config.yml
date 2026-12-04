@@ -171,3 +171,4 @@ collections:
               - { name: text, label: Text, widget: text, required: false }
               - { name: anlass, label: 'Rückblick (Kürzel des Anlasses)', widget: string, required: false }
               - { name: dokument, label: 'Dokument (z.B. /dokumente/datei.pdf)', widget: string, required: false }
+              - { name: beitrag, label: 'Beitrag (Kürzel des Beitrags unter Aktuelles)', widget: string, required: false }

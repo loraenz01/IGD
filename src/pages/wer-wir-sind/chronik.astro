@@ -10,7 +10,7 @@ function anzeige(d: string) {
   if (m) return `${monate[Number(m) - 1]} ${j}`;
   return j;
 }
-type Eintrag = { datum: string; titel: string; text: string; anlass?: string; dokument?: string };
+type Eintrag = { datum: string; titel: string; text: string; anlass?: string; dokument?: string; beitrag?: string };
 const eintraege = ([...chronik.eintraege] as Eintrag[]).sort((a, b) => b.datum.localeCompare(a.datum)); // neueste zuerst
 ---
 <Base titel="Chronik – 20 Jahre IGD" beschreibung="20 Jahre IG Diessbach: Wahlen, Anlässe und wichtige Ereignisse im Überblick.">
@@ -23,10 +23,11 @@ const eintraege = ([...chronik.eintraege] as Eintrag[]).sort((a, b) => b.datum.l
             <p class="zeitstrahl__datum">{anzeige(e.datum)}</p>
             <h2 class="zeitstrahl__titel">{e.titel}</h2>
             {e.text && <p>{e.text}</p>}
-            {('anlass' in e || 'dokument' in e) && (
+            {(e.anlass || e.dokument || e.beitrag) && (
               <p class="zeitstrahl__links">
-                {'anlass' in e && <a href={`/anlaesse/${e.anlass}/`}>Zum Rückblick</a>}
-                {'dokument' in e && <a href={e.dokument}>Wahlresultate (PDF)</a>}
+                {e.anlass && <a href={`/anlaesse/${e.anlass}/`}>Zum Rückblick</a>}
+                {e.beitrag && <a href={`/aktuelles/${e.beitrag}/`}>Zum Beitrag</a>}
+                {e.dokument && <a href={e.dokument}>Wahlresultate (PDF)</a>}
               </p>
             )}
           </li>
