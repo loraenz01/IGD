@@ -1,9 +1,10 @@
 ---
 titel: 20. Hauptversammlung
 datum: 2027-05-13
-ort: Diessbach (Ort und Zeit folgen)
-kurz: Hauptversammlung mit Präsentation der neuen Website.
+zeit_von: "19:00"
+ort: Mehrzweckhalle Diessbach
+kurz: Hauptversammlung der IG Diessbach mit Präsentation der neuen Website.
 anmeldung: false
 ---
 
-An der 20. Hauptversammlung präsentieren wir unter anderem die neue Website. Einladung und Traktanden folgen. *(Platzhalter – Zeit und Ort vom Vorstand bestätigen.)*
+An der 20. Hauptversammlung blicken wir auf das Vereinsjahr zurück und präsentieren unter anderem die neue Website. Die Einladung mit den Traktanden erhalten die Mitglieder rechtzeitig.

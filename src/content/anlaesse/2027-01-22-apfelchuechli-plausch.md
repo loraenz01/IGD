@@ -1,9 +1,12 @@
 ---
 titel: Apfelchüechli-Plausch
 datum: 2027-01-22
-ort: Diessbach (Ort und Zeit folgen)
+zeit_von: "18:00"
+ort: Mehrzweckhalle Diessbach
 kurz: Gemütlicher Winterabend mit frischen Apfelchüechli – für die ganze Bevölkerung.
-anmeldung: true
+anmeldung: false
 ---
 
-Der traditionelle Winterhöck der IG Diessbach mit frisch zubereiteten Apfelchüechli und Vanillesauce. Zeit und Ort folgen. *(Platzhalter – vom Vorstand ergänzen. In den letzten Jahren: ab 17.30 Uhr in der Eingangshalle der MZH.)*
+Die IG Diessbach lädt die ganze Bevölkerung herzlich zum traditionellen Apfelchüechli-Plausch ein: frisch zubereitete Apfelchüechli mit Vanillesauce und gute Gespräche unter Nachbarn. Wer es lieber salzig mag, bekommt ein Chäschüechli.
+
+Kommen Sie einfach vorbei, eine Anmeldung ist nicht nötig. Wir freuen uns auf Sie!
