@@ -101,9 +101,11 @@ collections:
         fields:
           - { name: titel, label: Titel, widget: string }
           - { name: worum, label: 'Worum geht es? (2–3 Sätze, einfache Sprache)', widget: text }
-          - { name: kosten, label: 'Was kostet es?', widget: string, required: false }
-          - { name: empfehlung, label: Unsere Empfehlung, widget: select, options: [Ja, Nein, Stimmfreigabe, Kenntnisnahme] }
+          - { name: kosten, label: 'Was kostet es?', widget: text, required: false }
+          - { name: antrag, label: Antrag des Gemeinderats, widget: text, required: false }
+          - { name: empfehlung, label: Unsere Empfehlung, widget: select, options: [Ja, Nein, Stimmfreigabe, Kenntnisnahme], required: false }
           - { name: begruendung, label: Kurze Begründung, widget: text, required: false }
+          - { name: beschluss, label: 'Entscheid der Versammlung (nachher ergänzen)', widget: string, required: false }
       - { name: body, label: 'Einleitung (optional)', widget: markdown, required: false }
 
   # ---------------------------------------------------------------- Personen
