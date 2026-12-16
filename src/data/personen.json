@@ -102,7 +102,7 @@
           "gremium": "Gemeinderat",
           "funktion": "Gemeinderätin",
           "status": "neu",
-          "ressort": null
+          "ressort": "Erziehung, Bildung und Sport"
         }
       ],
       "anliegen": [
@@ -149,7 +149,7 @@
           "gremium": "Gemeinderat",
           "funktion": "Gemeindepräsident",
           "status": "bisher",
-          "ressort": null
+          "ressort": "Präsidiales und Finanzen"
         }
       ],
       "anliegen": [
@@ -171,7 +171,7 @@
           "gremium": "Gemeinderat",
           "funktion": "Vize-Gemeindepräsident",
           "status": "neu",
-          "ressort": null
+          "ressort": "Bauten, Gemeindepolizei, Gemeindeliegenschaften und Sicherheit"
         }
       ],
       "anliegen": [

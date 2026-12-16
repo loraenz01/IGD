@@ -48,7 +48,11 @@ export async function anlaesse() {
 }
 
 export async function beitraege() {
-  return (await getCollection('aktuelles', (b) => import.meta.env.DEV || !b.data.entwurf)).sort(
+  // Entwürfe und Beiträge mit Datum in der Zukunft erscheinen erst am Erscheinungstag (täglicher Rebuild).
+  const heute = heuteZuerich();
+  return (
+    await getCollection('aktuelles', (b) => import.meta.env.DEV || (!b.data.entwurf && tag(b.data.datum) <= heute))
+  ).sort(
     (a, b) => +b.data.datum - +a.data.datum,
   );
 }
